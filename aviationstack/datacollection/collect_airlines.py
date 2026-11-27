@@ -1,7 +1,7 @@
 from __future__ import print_function
 import os
-import swagger_client
-from swagger_client.rest import ApiException
+from api_client.swagger_client import swagger_client
+from api_client.swagger_client.rest import ApiException
 from pprint import pprint
 import psycopg2
 import pandas as pd

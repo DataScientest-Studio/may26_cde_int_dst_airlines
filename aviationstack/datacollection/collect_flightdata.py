@@ -25,6 +25,8 @@ import pymongo as pm
 from datetime import datetime
 from dotenv import load_dotenv
 
+
+
 """_Script Summary_
 
     This script is intended for retrieving flight data
